@@ -21,9 +21,8 @@ The release testing will be performed on release candidates and depending on iss
             |<---4 weeks--->|              |<---4 weeks--->|
        +-----------------------------------------------------------> time
             |               |              |               |
-        ver w.x rc       ver w.x       ver y.z rc       ver y.z
+         code freeze       ver w.x       code freeze     ver y.z
 
-       rc - Release Candidate.
 
 Upcoming Releases
 ~~~~~~~~~~~~~~~~~
