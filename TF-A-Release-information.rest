@@ -44,7 +44,7 @@ Support for Deprecated Interfaces
 As mentioned in the compatibility policy, this is a live document cataloging all the deprecated interfaces in TF-A project and the Release version till when it will be supported.
 
 +-------------------+------------------+-----------------------+------------------------------------------+
-| Interface         | Deprecation Date | Support till Release  | Comments                                 |                
+| Interface         | Deprecation Date | Supported till Release| Comments                                 |                
 +===================+==================+=======================+==========================================+
 | Legacy Console API| Jan '18          | v2.1                  | Deprecated in favour of MULTI_CONSOLE_API|
 +-------------------+------------------+-----------------------+------------------------------------------+
