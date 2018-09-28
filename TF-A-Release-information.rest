@@ -1,0 +1,51 @@
+TF-A Release Information
+========================
+
+.. section-numbering::
+    :suffix: .
+
+.. contents::
+
+--------------
+
+Project Release Cadence
+-----------------------
+
+The project currently aims to do a release once every 6 months which will be tagged on the master branch. There will be code freeze (stop merging non-essential PRs) upto 4 weeks prior to the target relelase date. The release candidates will start appearing after this and only bug fixes or updates required for the release will be merged. A release branch may be created after code freeze if there are significant PRs that need merging onto the integration duing the merge window.
+
+The release testing will be performed on release candidates and depending on issues found, additional release candidates may be created to fix the issues.
+
+::
+
+                            |<----------6 months---------->|
+            |<---4 weeks--->|              |<---4 weeks--->|
+       +-----------------------------------------------------------> time
+            |               |              |               |
+        ver w.x rc       ver w.x       ver y.z rc       ver y.z
+
+       rc - Release Candidate.
+
+Upcoming Releases
+~~~~~~~~~~~~~~~~~
+
+These are the estimated dates for the upcoming release. These may change depending on project requirement and partner feedback.
+
++-----------------+--------------+---------------------+
+| Release Version |  Target Date | Expected Code Freeze|
++=================+==============+=====================+
+| v2.0            | Oct '18      |  Sep '18            |
++-----------------+--------------+---------------------+
+| v2.1            | Feb '19      |  Jan '19            |
++-----------------+--------------+---------------------+
+
+Support for Deprecated Interfaces  
+----------------------------------
+
+As mentioned in the compatibility policy, this is a live document cataloging all the deprecated interfaces in TF-A project and the Release version till when it will be supported.
+
++-------------------+------------------+-----------------------+------------------------------------------+
+| Interface         | Deprecation Date | Support till version  | Comments                                 |                
++===================+==================+=======================+==========================================+
+| Legacy Console API| Jan '18          | v2.1                  | Deprecated in favour of MULTI_CONSOLE_API|
++-------------------+------------------+-----------------------+------------------------------------------+
+
