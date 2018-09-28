@@ -38,7 +38,7 @@ These are the estimated dates for the upcoming release. These may change dependi
 | v2.1            | Apr '19      |  Mar '19            |
 +-----------------+--------------+---------------------+
 
-Support for Deprecated Interfaces  
+Removal of Deprecated Interfaces  
 ----------------------------------
 
 As mentioned in the compatibility policy, this is a live document cataloging all the deprecated interfaces in TF-A project and the Release version after which it will be removed.
