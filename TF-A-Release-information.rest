@@ -29,13 +29,13 @@ Upcoming Releases
 
 These are the estimated dates for the upcoming release. These may change depending on project requirement and partner feedback.
 
-+-----------------+--------------+---------------------+
-| Release Version |  Target Date | Expected Code Freeze|
-+=================+==============+=====================+
-| v2.0            | Oct '18      |  Sep '18            |
-+-----------------+--------------+---------------------+
-| v2.1            | Apr '19      |  Mar '19            |
-+-----------------+--------------+---------------------+
++-----------------+---------------------------+------------------------------+
+| Release Version |  Target Date              | Expected Code Freeze         |
++=================+===========================+==============================+
+| v2.0            | 1st week of Oct '18       | 1st week of Sep '18          |
++-----------------+---------------------------+------------------------------+
+| v2.1            | 5th week of March'19      | 1st week of Mar '19          |
++-----------------+---------------------------+------------------------------+
 
 Removal of Deprecated Interfaces  
 ----------------------------------
